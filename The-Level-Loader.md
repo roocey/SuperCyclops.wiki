@@ -1,5 +1,7 @@
 Super Cyclops uses Quill18's Level Loader script to automatically place prefabs based on an image file. Each pixel and its associated colors are used to generate a prefab object within the level.
 
+The Level Loader loads image data from /Assets/StreamingAssets. An image must be defined explicitly in the scene it is meant to represent. For example, a scene that is meant to be level 2-2 might associate with the image file "Level 2-2.png". In this case, the Level Loader must be told to load "Level 2-2.png".
+
 The purpose of this page is to detail every color code to object association. The format is "Color : (R, G, B) : Object". Assume all objects use a transparency value of 255 unless otherwise noted. Also note that "empty" tiles (e.g., air) are fully transparent pixels in the image file.
 
 Black : (0, 0, 0) : "Ground" Top Prefab (where "Ground" is grass, snow, planet, mushroom, etc)  
