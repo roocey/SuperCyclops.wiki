@@ -15,3 +15,11 @@ The player has partial control of their horizontal movement while in the air. In
 The player may also perform a wall jump. A wall jump may be performed when the player is actively pushing against a wall and presses the Jump button. A successful wall jump will launch the player in the opposite direction of their input (e.g., pressing Left into a wall will bounce the player to the Right) and up. 
 
 The player will receive a massive, temporary speed boost by pressing the Dash button. On the ground, the player can dash again as soon as their previous dash ends. In the air, the player can dash once per jump. Note that wall jumping resets the player's ability to dash. Thus, the player can jump > dash > wall jump > dash again > wall jump > dash yet again and so on.
+
+## The Camera #
+
+The camera in Super Cyclops is slightly more complex than a simple "center on the player" style. Instead, the camera has been designed to suit the typical nature of 2D platformers and to show the optimal amount of information while still keeping the player in mind.
+
+The camera's x-axis will center on the player while the player is moving forward (Right). Otherwise, when the player is still, the camera will show slightly more to the right. This is a deliberate design to ensure the player can generally see more of the challenges to come and less of the challenges they've (presumably) already conquered. Note that the x-axis of the camera is bound within the level. The camera will not move further left than the player's spawn point or further right than the goal flag.
+
+The camera's y-axis primarily works with platform snapping. When the player lands the camera will move up or down accordingly. The camera will not follow the player as they're jumping - only once they've landed! Note that there is an "emergency" exception where the camera will automatically move to the player moves out of the camera's vision. This shouldn't happen in most cases, but may occur when the player is falling long distances or going through a lengthy series of wall jumps.
