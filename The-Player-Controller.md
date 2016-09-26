@@ -14,7 +14,7 @@ The player has partial control of their horizontal movement while in the air. In
 
 The player may also perform a wall jump. A wall jump may be performed when the player is actively pushing against a wall and presses the Jump button. A successful wall jump will launch the player in the opposite direction of their input (e.g., pressing Left into a wall will bounce the player to the Right) and up. 
 
-The player will receive a massive, temporary speed boost by pressing the Dash button. On the ground, the player can dash again as soon as their previous dash ends. In the air, the player can dash once per jump. Note that wall jumping resets the player's ability to dash. Thus, the player can jump > dash > wall jump > dash again > wall jump > dash yet again and so on.
+The player will receive a massive, temporary speed boost by pressing the Dash button. On the ground, the player can dash again as soon as their previous dash ends. In the air, the player can dash once per jump. Note that wall jumping resets the player's ability to dash. Thus, the player can jump > dash > wall jump > dash again > wall jump > dash yet again and so on. Dashing midair will significantly reduce the player's current y-velocity (a dash can be used to stifle a jump or slow a fall).
 
 ## The Camera #
 
